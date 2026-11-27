@@ -1,0 +1,1062 @@
+[
+{
+"name": "audio_count",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "bibliography_note",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "contributions",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "affiliations",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "affiliation_ordinal",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "institution",
+"mode": "NULLABLE",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "country_code",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "institution_doi",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "institution_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "institution_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "ror",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "position",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "biography",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "contribution_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "contribution_ordinal",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "contribution_type",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "contributor",
+"mode": "NULLABLE",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "contributor_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "first_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "full_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "last_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "orcid",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "website",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "first_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "full_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "last_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "main_contribution",
+"mode": "NULLABLE",
+"type": "BOOLEAN",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "copyright_holder",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "cover_caption",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "cover_url",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "created_at",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "doi",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "edition",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "first_page",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "full_title",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "fundings",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "funding_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "grant_number",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "institution",
+"mode": "NULLABLE",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "country_code",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "institution_doi",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "institution_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "institution_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "ror",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "jurisdiction",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "program",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "project_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "project_shortname",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "general_note",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "image_count",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "imprint",
+"mode": "NULLABLE",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "crossmark_doi",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "imprint_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "imprint_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "imprint_url",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "publisher",
+"mode": "NULLABLE",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "publisher_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "publisher_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "publisher_shortname",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "publisher_url",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+}
+]
+},
+{
+"name": "issues",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "issue_ordinal",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "series",
+"mode": "NULLABLE",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "issn_digital",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "issn_print",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "series_cfp_url",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "series_description",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "series_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "series_name",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "series_type",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "series_url",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+}
+]
+},
+{
+"name": "landing_page",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "languages",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "language_code",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "language_relation",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "main_language",
+"mode": "NULLABLE",
+"type": "BOOLEAN",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "last_page",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "lccn",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "license",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "long_abstract",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "oclc",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "page_breakdown",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "page_count",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "page_interval",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "place",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "publication_date",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "publications",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "depth_in",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "depth_mm",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "height_in",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "height_mm",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "isbn",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "locations",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "canonical",
+"mode": "NULLABLE",
+"type": "BOOLEAN",
+"description": "",
+"fields": []
+},
+{
+"name": "full_text_url",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "landing_page",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "location_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "location_platform",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "prices",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "currency_code",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "unit_price",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "publication_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "publication_type",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "weight_g",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "weight_oz",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "width_in",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "width_mm",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "reference",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "references",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "article_title",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "author",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "doi",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "edition",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "first_page",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "isbn",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "issn",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "issue",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "journal_title",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "publication_date",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "reference_ordinal",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "retrieval_date",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "series_title",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "unstructured_citation",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "url",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "volume",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "volume_title",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "relations",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "related_work_doi",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "related_work_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "related_work_title",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "related_work_type",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "relation_ordinal",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "relation_type",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "short_abstract",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "subjects",
+"mode": "REPEATED",
+"type": "RECORD",
+"description": "",
+"fields": [
+{
+"name": "subject_code",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "subject_ordinal",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "subject_type",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]
+},
+{
+"name": "subtitle",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "table_count",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "title",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "toc",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "updated_at",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "updated_at_with_relations",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "video_count",
+"mode": "NULLABLE",
+"type": "NUMERIC",
+"description": "",
+"fields": []
+},
+{
+"name": "withdrawn_date",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "work_id",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "work_status",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+},
+{
+"name": "work_type",
+"mode": "NULLABLE",
+"type": "STRING",
+"description": "",
+"fields": []
+}
+]

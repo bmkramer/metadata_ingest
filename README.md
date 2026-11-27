@@ -248,6 +248,19 @@ Tables are currently not partitioned or clustered - this would be a useful futur
   - license: CC0 
   - [JSON schema](./databases/ror/schema/)
 
+- ### Thoth
+  - [Google Big Query link](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=thoth&page=dataset)
+  - source and documentation:
+    - https://export.thoth.pub/ (documentation)
+    - https://doi.org/10.5281/zenodo.13986219 (download)
+  - release date: 2025-08-22
+  - license: CC0 
+  - [JSON schema](./databases/thoth/schema/)
+  - - [SQL processing scripts - for schema](./databases/thoth  rhn/sql/)
+  - note:
+    - converted from PostgreSQL by [Martin Fenner](https://front-matter.de/mfenner/)
+    - schema derived from data using JSON_KEYS() and JSON_TYPE() (applied iteratively over nested variables)
+
 - ### Truthtables
   - [Google Big Query link](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=truthtables&page=dataset)
   - **Processed** tables indicating presence (TRUE/FALSE) and count of several metadata elemements for each record in a data source.

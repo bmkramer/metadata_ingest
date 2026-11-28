@@ -1,6 +1,8 @@
 WITH TABLE AS (
 SELECT
 
+--- use variable name assigned in query 0
+
 JSON_KEYS(col1) as keys
 
 FROM `sos-datasources.upload.upload_thoth_json_table`

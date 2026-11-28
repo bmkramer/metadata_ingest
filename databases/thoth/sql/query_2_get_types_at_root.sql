@@ -3,6 +3,7 @@ WITH TABLE AS (
 SELECT
 
 --- for nested variables (objects only) use underscore in variable name
+--- example variables shown
 
 ANY_VALUE(JSON_TYPE(col1.doi)) as doi,
 ANY_VALUE(JSON_TYPE(col1.imprint)) as imprint,

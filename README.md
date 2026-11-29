@@ -256,7 +256,7 @@ Tables are currently not partitioned or clustered - this would be a useful futur
   - release date: 2025-08-22
   - license: CC0 
   - [JSON schema](./databases/thoth/schema/)
-  - - [SQL processing scripts - for schema](./databases/thoth/sql/)
+  - [SQL processing scripts - for schema derivation](./databases/thoth/sql/)
   - note:
     - converted from PostgreSQL by [Martin Fenner](https://front-matter.de/mfenner/)
     - schema derived from data using JSON_KEYS() and JSON_TYPE() (applied iteratively over nested variables)

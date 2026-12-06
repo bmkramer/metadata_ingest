@@ -36,6 +36,26 @@
   "description": ""
   },
   {
+  "name": "indicators",
+  "description": "Indicators computed for this result, for example UsageCount ones",
+  "type": "RECORD",
+  "mode": "NULLABLE",
+  "fields": [
+    {
+    "name": "citationCount",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": ""
+    },
+    {
+    "name": "downloads",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": ""
+    }
+  ]
+  },
+  {
   "name": "pids",
   "type": "RECORD",
   "mode": "REPEATED",

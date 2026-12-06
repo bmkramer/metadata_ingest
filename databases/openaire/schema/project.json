@@ -134,6 +134,26 @@
     "mode": "NULLABLE"
   },
   {
+    "name": "originalIds",
+    "description": "",
+    "type": "RECORD",
+    "mode": "REPEATED",
+    "fields": [
+      {
+        "name": "scheme",
+        "description": "The scheme of the identifier",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "value",
+        "description": "The value in the schema",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      }
+    ]
+  },
+  {
     "name": "startDate",
     "type": "DATE",
     "mode": "NULLABLE"

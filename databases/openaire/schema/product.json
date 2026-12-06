@@ -650,7 +650,8 @@
        {
         "name": "blank",
         "type": "STRING",
-        "mode": "NULLABLE"
+        "mode": "NULLABLE",
+        "description": "can be removed in future versions"
       },
       {
         "name": "box",

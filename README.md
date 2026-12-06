@@ -186,9 +186,9 @@ Tables are currently not partitioned or clustered - this would be a useful futur
 - ### OpenAIRE
   - [Google Big Query link](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=openaire&page=dataset) 
   - source and documentation: https://doi.org/10.5281/zenodo.3516917
-  - release date: 2026-06-08 (provided by OpenAIRE)
+  - release date: 2026-11-27 (provided by OpenAIRE)
   - [JSON schemas](./databases/openaire/schema/)
-  - [overview of relation tables with record counts (csv)](./databases/openaire/relation_tables_20260608.csv)
+  - [overview of tables with record counts (csv)](./databases/openaire/openaire_2026117_table_counts.tsv)
   - license: CC BY 4.0
   - notes:
     - the dataset in Google Big Query contains separate tables for the different entities in the OpenAIRE graph:
@@ -199,7 +199,7 @@ Tables are currently not partitioned or clustered - this would be a useful futur
       - communities
       - relations (tables indicating the relation between the different entities)
     - relation tables provided by OpenAIRE are split by type of source entity and relationship type; relations are provided in one direction only
-    - some relationship tables have a different record count then reported by OpenAIRE (this is under investigation)
+    - relation tables *person_authorship* and *project_hasParticipant* are not included yet pending preprocessing to fit documented schema. 
 
 - ### OpenAPC
   - [Google Big Query link](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=openapc&page=dataset) 

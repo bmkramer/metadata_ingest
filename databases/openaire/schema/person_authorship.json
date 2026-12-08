@@ -39,7 +39,7 @@
       "name": "provenance",
       "type": "STRING",
       "mode": "NULLABLE",
-      "description": "",
+      "description": ""
       },
       {
       "name": "ror",

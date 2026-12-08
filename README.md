@@ -199,7 +199,6 @@ Tables are currently not partitioned or clustered - this would be a useful futur
       - communities
       - relations (tables indicating the relation between the different entities)
     - relation tables provided by OpenAIRE are split by type of source entity and relationship type; relations are provided in one direction only
-    - relation tables *person_authorship* and *project_hasParticipant* are not included yet pending preprocessing to fit documented schema. 
 
 - ### OpenAPC
   - [Google Big Query link](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=openapc&page=dataset) 

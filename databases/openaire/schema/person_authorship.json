@@ -37,23 +37,9 @@
       },
       {
       "name": "provenance",
-      "type": "RECORD",
+      "type": "STRING",
       "mode": "NULLABLE",
-      "description": "The reason why OpenAIRE holds the relation",
-      "fields": [
-        {
-          "name": "provenance",
-          "type": "STRING",
-          "mode": "NULLABLE",
-          "description": "The reason why OpenAIRE holds the relation "
-        },
-        {
-          "name": "trust",
-          "type": "FLOAT",
-          "mode": "NULLABLE",
-          "description": "The trust of the relation in the range of [0,1]. Where greater the number, more the trust. Harvested relationships have typically a high trust (0.9). The trust of inferred relationship is calculated by the inference algorithm that generated them, as described in https://graph.openaire.eu/about#architecture (Enrichment --> Mining)"
-        }
-        ]
+      "description": "",
       },
       {
       "name": "ror",
@@ -88,6 +74,26 @@
   "type": "STRING",
   "mode": "NULLABLE",
   "description": ""
+  },
+  {
+      "name": "provenance",
+      "type": "RECORD",
+      "mode": "NULLABLE",
+      "description": "The reason why OpenAIRE holds the relation",
+      "fields": [
+        {
+          "name": "provenance",
+          "type": "STRING",
+          "mode": "NULLABLE",
+          "description": "The reason why OpenAIRE holds the relation "
+        },
+        {
+          "name": "trust",
+          "type": "FLOAT",
+          "mode": "NULLABLE",
+          "description": "The trust of the relation in the range of [0,1]. Where greater the number, more the trust. Harvested relationships have typically a high trust (0.9). The trust of inferred relationship is calculated by the inference algorithm that generated them, as described in https://graph.openaire.eu/about#architecture (Enrichment --> Mining)"
+        }
+      ]
   },
   {
   "name": "rank",

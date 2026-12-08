@@ -43,7 +43,6 @@
   },
   {
     "name": "originalIds",
-    "description": "",
     "type": "STRING",
     "mode": "REPEATED"
   },

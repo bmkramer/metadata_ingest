@@ -234,7 +234,7 @@ Tables are currently not partitioned or clustered - this would be a useful futur
 - ### PKP
   - [Google Big Query link](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=pkp&page=dataset)
   - source and documentation: https://doi.org/10.7910/DVN/OCZNVY
-  - release date: 2025-11-21 (previous version 2024-12-02)
+  - release date: 2026-07-18 (previous versions 2025-11-21, 2024-12-02)
   - license: CC0
   - [JSON schema](./databases/pkp/schema/)
 

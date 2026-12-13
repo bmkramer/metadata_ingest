@@ -1,5 +1,19 @@
 [
   {
+    "name": "context_name",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "",
+    "fields": []
+  },
+  {
+    "name": "issn",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "",
+    "fields": []
+  },
+  {
     "name": "oai_url",
     "mode": "NULLABLE",
     "type": "STRING",
@@ -14,16 +28,30 @@
     "fields": []
   },
   {
-    "name": "version",
+    "name": "country",
     "mode": "NULLABLE",
     "type": "STRING",
     "description": "",
     "fields": []
   },
   {
-    "name": "admin_email",
+    "name": "region",
     "mode": "NULLABLE",
     "type": "STRING",
+    "description": "",
+    "fields": []
+  },
+  {
+    "name": "total_record_count",
+    "mode": "NULLABLE",
+    "type": "INTEGER",
+    "description": "",
+    "fields": []
+  },
+  {
+    "name": "record_count_2025",
+    "mode": "NULLABLE",
+    "type": "INTEGER",
     "description": "",
     "fields": []
   },
@@ -49,70 +77,7 @@
     "fields": []
   },
   {
-    "name": "context_name",
-    "mode": "NULLABLE",
-    "type": "STRING",
-    "description": "",
-    "fields": []
-  },
-  {
     "name": "stats_id",
-    "mode": "NULLABLE",
-    "type": "STRING",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "total_record_count",
-    "mode": "NULLABLE",
-    "type": "INTEGER",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "issn",
-    "mode": "NULLABLE",
-    "type": "STRING",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "country_marc",
-    "mode": "NULLABLE",
-    "type": "STRING",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "country_issn",
-    "mode": "NULLABLE",
-    "type": "STRING",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "country_doaj",
-    "mode": "NULLABLE",
-    "type": "STRING",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "country_tld",
-    "mode": "NULLABLE",
-    "type": "STRING",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "country_ip",
-    "mode": "NULLABLE",
-    "type": "STRING",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "country_consolidated",
     "mode": "NULLABLE",
     "type": "STRING",
     "description": "",
@@ -164,55 +129,6 @@
     "name": "unresponsive_context",
     "mode": "NULLABLE",
     "type": "BOOLEAN",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "record_count_2020",
-    "mode": "NULLABLE",
-    "type": "INTEGER",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "record_count_2021",
-    "mode": "NULLABLE",
-    "type": "INTEGER",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "record_count_2022",
-    "mode": "NULLABLE",
-    "type": "INTEGER",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "record_count_2023",
-    "mode": "NULLABLE",
-    "type": "INTEGER",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "record_count_2024",
-    "mode": "NULLABLE",
-    "type": "INTEGER",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "record_count_2025",
-    "mode": "NULLABLE",
-    "type": "INTEGER",
-    "description": "",
-    "fields": []
-  },
-  {
-    "name": "region",
-    "mode": "NULLABLE",
-    "type": "STRING",
     "description": "",
     "fields": []
   }

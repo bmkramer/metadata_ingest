@@ -151,7 +151,7 @@ Tables are currently not partitioned or clustered - this would be a useful futur
   - source and documentation:
     - https://doaj.org/docs/public-data-dump/ (documentation)
     - https://doaj.org/csv (download)
-  - release date: 2026-01-03 (previous version 2025-07-31)
+  - release date: 2026-11-12 (previous versions 2026-01-03, 2025-07-31)
   - license: CC0
   - [JSON schema](./databases/doaj/schema/) (automatic schema detection from csv)
   - notes:
